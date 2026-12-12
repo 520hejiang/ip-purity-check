@@ -1,0 +1,35 @@
+{
+  "name": "ip-purity-check",
+  "version": "1.0.0",
+  "description": "Score how clean an IP address looks (0-100): proxy/VPN/Tor/hosting detection, DNS blocklists, ASN heuristics. Zero dependencies, no API key.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "bin": {
+    "ip-purity-check": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "homepage": "https://tomai.uk/en/tools/ip-purity",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/520hejiang/ip-purity-check.git"
+  },
+  "keywords": [
+    "ip",
+    "ip-lookup",
+    "proxy-detection",
+    "vpn-detection",
+    "tor",
+    "datacenter",
+    "dnsbl",
+    "asn",
+    "osint",
+    "network-tools"
+  ]
+}
